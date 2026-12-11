@@ -9,7 +9,7 @@
         "capabilities_aap_anc_off_mode_disabled": "معطّل",
         "capabilities_aap_press_and_hold_volume_down": "خفض مستوى الصوت",
         "capabilities_aap_press_and_hold_volume_up": "رفع مستوى الصوت",
-        "capabilities_aap_digital_crown_label": "Digital Crown",
+        "capabilities_aap_digital_crown_label": "التاج الرقمي",
         "capabilities_aap_digital_crown_back_to_front": "من الخلف إلى الأمام",
         "capabilities_aap_digital_crown_front_to_back": "من الأمام إلى الخلف",
         "capabilities_aap_cycle_modes_label": "التحكم في الضوضاء من سماعات الرأس",
@@ -93,7 +93,7 @@
         "capabilities_cmn_ear_detection_lower_volume_label": "خفض الصوت عند إبعاد سماعة عن الأذن",
         "capabilities_cmn_ear_detection_switch_to_speaker_label": "التبديل إلى مكبر الصوت عند نزع السماعات بالكامل",
         "capabilities_cmn_volume_reduction_off_label": "إيقاف",
-        "settings_hotkey_error": "<Key1/>مفاتيح الاختصار لا تعمل في كل الاضافات بسبب تحديث لـSteamOS. لا يوجد حل حاليا، الاختصارات ستظل مبطلة.",
+        "settings_hotkey_error": "<Key1/> مفاتيح الاختصار لا تعمل في كل الإضافات بسبب تحديث SteamOS. لا يوجد حل حالياً، الاختصارات ستظل معطلة.",
         "capabilities_cmn_bluetooth_codec_label": "ترميز البلوتوث",
         "capabilities_cmn_bluetooth_codec_menu": "اختر الترميز",
         "capabilities_cmn_bluetooth_codec_button_secondary": "عرض الوصف",
@@ -104,6 +104,16 @@
         "settings_auto_select_tab_label": "اختيار علامة التبويب تلقائيًا",
         "settings_auto_select_tab_description": "عند فتح الإضافة، انتقل إلى علامة التبويب «سماعات الرأس» إذا لم تكن سماعات الرأس متصلة.",
         "settings_animation_label": "رسوم متحركة لسماعات الرأس",
-        "settings_animation_description": "<Key1/> تطبيق MagicPods مخصص لأجهزة الكمبيوتر فقط. يعرض رسوم متحركة لسماعات AirPods و Beats، على غرار iPhone، عند فتح علبة سماعات الرأس."
+        "settings_animation_description": "<Key1/> تطبيق MagicPods مخصص لأجهزة الكمبيوتر فقط. يعرض رسوم متحركة لسماعات AirPods و Beats، على غرار iPhone، عند فتح علبة سماعات الرأس.",
+        "capabilities_aap_high_resolution_microphone_label": "ميكروفون عالي الدقة",
+        "capabilities_aap_high_resolution_microphone_description": "يوفر جودة صوت وميكروفون أعلى بكثير مقارنةً بوضع البلوتوث (سماعة الرأس / Hands-Free). ومع ذلك، تظل جودة تشغيل الصوت أقل بشكل ملحوظ مقارنةً بوضع سماعات الرأس العادي.\n\nعند تفعيل هذا الخيار، يتم إنشاء وتحديد جهاز إدخال الصوت «MagicPods Virtual Mic» تلقائيًا. وعند تعطيله، يتوقف نقل الصوت وتتم إزالة الجهاز.\n\nإذا لم يعمل الميكروفون، فتأكد من تحديد «MagicPods Virtual Mic» كجهاز إدخال الصوت.\n\nقم بتعطيل «اكتشاف المحادثة» في إعدادات سماعات الرأس لمنع انخفاض مستوى الصوت تلقائيًا أثناء استخدام الميكروفون.",
+        "capabilities_cmn_ear_detection_label": "الكشف التلقائي عن الأذن",
+        "settings_header_battery_icon_header": "البطارية في الشريط العلوي",
+        "settings_header_battery_icon_label": "رمز البطارية",
+        "settings_header_battery_icon_description": "<Key1/> أعد تحميل الإضافة في إعدادات Decky Loader لتطبيق التغييرات.",
+        "settings_header_battery_icon_text_label": "نسبة شحن البطارية",
+        "settings_header_battery_icon_text_description": "إظهار نسبة شحن البطارية بجانب الأيقونة.",
+        "settings_header_battery_icon_split_label": "أيقونة البطارية المنقسمة",
+        "settings_header_battery_icon_split_description": "إظهار مستوى بطارية السماعة اليسرى (في الأعلى) واليمنى (في الأسفل) بشكل منفصل."
     }
 }
